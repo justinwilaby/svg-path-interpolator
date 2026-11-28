@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1280 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="grad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(0,0,0);stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="none" />
+  <!-- Spirograph Pattern Generated via geometric rotation of complex paths -->
+  <g fill="none" stroke="black" stroke-width="1">
+    <!-- We'll create a series of paths that look like a Spirograph -->
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(30 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(60 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(90 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(120 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(150 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(180 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(210 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(240 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(270 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(300 640 450)" opacity="0.5" />
+    <path d="M640,450 C700,300 900,300 940,450 C900,600 700,600 640,450 Z" transform="rotate(330 640 450)" opacity="0.5" />
+
+    <!-- More complex inner geometry -->
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(15 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(45 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(75 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(105 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(135 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(165 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(195 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(225 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(255 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(285 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(315 640 450)" opacity="0.4" />
+    <path d="M640,450 C680,400 750,400 780,450 C750,500 680,500 640,450 Z" transform="rotate(345 640 450)" opacity="0.4" />
+
+    <!-- Extremely fine detail paths -->
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(10 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(30 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(50 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(70 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(90 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(110 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(130 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(150 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(170 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(190 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(210 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(230 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(250 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(270 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(290 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(310 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(330 640 450)" opacity="0.3" />
+    <path d="M640,450 C650,440 660,440 670,450 C660,460 650,460 640,450 Z" transform="rotate(350 640 450)" opacity="0.3" />
+  </g>
+</svg>
