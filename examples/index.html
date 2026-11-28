@@ -7,6 +7,8 @@
 <body>
 <label for="scaleX">Scale X</label>
 <input style="margin-left:20px;" type="range" max="1" min="-1" step=".001" value="0" id="scaleX">
+<label for="pointsPerFrame">Points per frame</label>
+<input style="margin-left:20px;" type="range" min="1" max="50" step="1" value="5" id="pointsPerFrame">
 <label for="scaleY">Scale Y</label>
 <input style="margin-left:20px;" type="range" max="1" min="-1" step=".001" value="0" id="scaleY">
 <canvas style="position: absolute; top: 40px; left:10px;" width="1280" height="900"></canvas>
@@ -24,11 +26,15 @@
     roundToNearest: 0.25,
     sampleFrequency: 0.001,
   },'../node_modules/sax-wasm/lib/sax-wasm.wasm');
-  const swirlsSvgResponse = await fetch('./vortex.svg');
+  const swirlsSvgResponse = await fetch('./landscape.svg');
   const bytes = new Uint8Array(await swirlsSvgResponse.arrayBuffer());
   const paths = interpolator.processSVG(bytes);
   console.log('Created', paths.length, 'paths');
-  animatePaths(paths);
+
+  const canvases = document.querySelectorAll('canvas');
+  const scaleX = document.querySelector('#scaleX');
+  const scaleY = document.querySelector('#scaleY');
+  animatePaths(paths, scaleX, scaleY, canvases);
 </script>
 </body>
 </html>

@@ -2,6 +2,14 @@
 
 All notable changes are documented here.
 
+## 1.0.1
+
+- Updated `sax-wasm` from 3.1.4 to 3.3.0.
+- Added landscape and spirograph SVG examples. The browser demo draws the landscape
+  with normalized coordinates, live X/Y scaling, and adjustable points per frame.
+- Completed drawings stay visible until the next frame, and scale changes restart
+  drawing on clean canvases.
+
 ## 1.0.0
 
 ### Breaking changes
